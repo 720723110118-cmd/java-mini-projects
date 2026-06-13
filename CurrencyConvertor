@@ -1,0 +1,21 @@
+import java.util.Scanner;
+public class CurrencyCalculator {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        double exchangeRate = 83.0; // 1 USD = 83 INR
+
+        System.out.println("Currency Converter");
+        System.out.print("Enter amount in USD: ");
+
+        double usd = sc.nextDouble();
+
+        double inr = usd * exchangeRate;
+
+        System.out.println("\nConverted Amount:");
+        System.out.println(usd + " USD = " + inr + " INR");
+
+        sc.close();
+    }
+}
